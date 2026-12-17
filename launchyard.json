@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Nova Anvil",
+    "slug": "nova-anvil",
+    "genre": "utility",
+    "seed": 598120382,
+    "os_target": "macos",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "dir_organizer",
+        "name": "Directory Organizer",
+        "desc": "Classify files by extension"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "dry_run_first",
+        "name": "Dry-Run Guard",
+        "desc": "Preview actions before applying"
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "cobalt_ops",
+        "name": "Cobalt Ops",
+        "desc": "Blue on deep navy",
+        "extra": {
+          "accent": "#60A5FA",
+          "bg": "#0B1120",
+          "danger": "#FB923C",
+          "text": "#E0ECFF"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 15,
+      "name_max": 40,
+      "notes_limit": 11,
+      "poll_ticks": 4,
+      "tone_shift": 2
+    },
+    "description": "Nova Anvil is a small tool built in Rust for one job: Directory Organizer. Results go through Dry-Run Guard, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "4bb66a8f40f45afb7189036c7d0439145fae55dec38586e255d777ae63785449",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "nova_anvil/__init__.py",
+    "nova_anvil/__main__.py",
+    "nova_anvil/core.py",
+    "nova_anvil/ui.py",
+    "tests/test_core.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
